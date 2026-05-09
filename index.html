@@ -165,7 +165,7 @@ function applyTheme(th){
 function updateUI(){
   document.querySelectorAll('[data-t]').forEach(function(el){var k=el.dataset.t,v=T[L][k];if(!v)return;var ic=el.querySelector('i');if(el.tagName==='BUTTON'||el.closest('.ctx-item')){el.childNodes.forEach(function(c){if(c.nodeType===3)c.remove()});if(ic)el.appendChild(ic.cloneNode());el.appendChild(document.createTextNode(' '+v))}else{el.textContent=v}});
   document.getElementById('sav').textContent=t('saved');
-  document.querySelector('.wm').innerHTML=t('made')+' <a href="https://linkedin.com/in/your-profile" target="_blank">LinkedIn</a>';
+  document.querySelector('.wm').innerHTML=t('made')+' <a href="https://www.linkedin.com/in/ilaha-ismayilova/" target="_blank">İlahə İsmayılova</a>';
 }
 function buildCV(){
   var s=S,h='';h+='<div class="cv-section" draggable="true"><div style="display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap;margin-bottom:2rem" id="headerArea">';
